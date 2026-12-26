@@ -1,0 +1,61 @@
+hijri_year,model,city,week,forecast,season,hijri_day
+1448,Recent average,Makkah,2027-02-07,585.767,Ramadan,3
+1448,Recent average,Makkah,2027-02-14,585.767,Ramadan,10
+1448,Recent average,Makkah,2027-02-21,585.767,Ramadan,17
+1448,Recent average,Makkah,2027-02-28,585.767,Ramadan,24
+1448,Recent average,Makkah,2027-03-07,585.767,Eid al-Fitr,2
+1448,Recent average,Madinah,2027-02-07,620.148,Ramadan,3
+1448,Recent average,Madinah,2027-02-14,620.148,Ramadan,10
+1448,Recent average,Madinah,2027-02-21,620.148,Ramadan,17
+1448,Recent average,Madinah,2027-02-28,620.148,Ramadan,24
+1448,Recent average,Madinah,2027-03-07,620.148,Eid al-Fitr,2
+1448,Recent average,Jeddah,2027-02-07,1959.2515,Ramadan,3
+1448,Recent average,Jeddah,2027-02-14,1959.2515,Ramadan,10
+1448,Recent average,Jeddah,2027-02-21,1959.2515,Ramadan,17
+1448,Recent average,Jeddah,2027-02-28,1959.2515,Ramadan,24
+1448,Recent average,Jeddah,2027-03-07,1959.2515,Eid al-Fitr,2
+1448,Last year (Hijri),Makkah,2027-02-07,770.2046598896012,Ramadan,3
+1448,Last year (Hijri),Makkah,2027-02-14,856.6971729021312,Ramadan,10
+1448,Last year (Hijri),Makkah,2027-02-21,890.5528076682465,Ramadan,17
+1448,Last year (Hijri),Makkah,2027-02-28,964.9474069471313,Ramadan,24
+1448,Last year (Hijri),Makkah,2027-03-07,723.2682563413548,Eid al-Fitr,2
+1448,Last year (Hijri),Madinah,2027-02-07,618.2994933397039,Ramadan,3
+1448,Last year (Hijri),Madinah,2027-02-14,669.9555578808072,Ramadan,10
+1448,Last year (Hijri),Madinah,2027-02-21,738.756016770028,Ramadan,17
+1448,Last year (Hijri),Madinah,2027-02-28,769.6509486790227,Ramadan,24
+1448,Last year (Hijri),Madinah,2027-03-07,692.7910406162132,Eid al-Fitr,2
+1448,Last year (Hijri),Jeddah,2027-02-07,1976.251459545893,Ramadan,3
+1448,Last year (Hijri),Jeddah,2027-02-14,2157.9430542348505,Ramadan,10
+1448,Last year (Hijri),Jeddah,2027-02-21,2440.0051085060127,Ramadan,17
+1448,Last year (Hijri),Jeddah,2027-02-28,2427.0453088853287,Ramadan,24
+1448,Last year (Hijri),Jeddah,2027-03-07,2085.801261018838,Eid al-Fitr,2
+1448,Prophet,Makkah,2027-02-07,831.524682450213,Ramadan,3
+1448,Prophet,Makkah,2027-02-14,859.9471791634285,Ramadan,10
+1448,Prophet,Makkah,2027-02-21,884.7168624128113,Ramadan,17
+1448,Prophet,Makkah,2027-02-28,1178.4580058003405,Ramadan,24
+1448,Prophet,Makkah,2027-03-07,655.4951251795526,Eid al-Fitr,2
+1448,Prophet,Madinah,2027-02-07,617.1064272333518,Ramadan,3
+1448,Prophet,Madinah,2027-02-14,611.3896648194442,Ramadan,10
+1448,Prophet,Madinah,2027-02-21,640.794090191842,Ramadan,17
+1448,Prophet,Madinah,2027-02-28,926.7850097484292,Ramadan,24
+1448,Prophet,Madinah,2027-03-07,594.5701561943414,Eid al-Fitr,2
+1448,Prophet,Jeddah,2027-02-07,1982.8007427071436,Ramadan,3
+1448,Prophet,Jeddah,2027-02-14,1957.8374346456042,Ramadan,10
+1448,Prophet,Jeddah,2027-02-21,1981.677580901012,Ramadan,17
+1448,Prophet,Jeddah,2027-02-28,2749.3846987027755,Ramadan,24
+1448,Prophet,Jeddah,2027-03-07,1588.1426409567564,Eid al-Fitr,2
+1448,XGBoost,Makkah,2027-02-07,692.9784200845957,Ramadan,3
+1448,XGBoost,Makkah,2027-02-14,670.4192624691725,Ramadan,10
+1448,XGBoost,Makkah,2027-02-21,752.4084539092183,Ramadan,17
+1448,XGBoost,Makkah,2027-02-28,1085.3655540214777,Ramadan,24
+1448,XGBoost,Makkah,2027-03-07,607.697129763186,Eid al-Fitr,2
+1448,XGBoost,Madinah,2027-02-07,594.7179253048896,Ramadan,3
+1448,XGBoost,Madinah,2027-02-14,563.7576092934609,Ramadan,10
+1448,XGBoost,Madinah,2027-02-21,659.7723653170466,Ramadan,17
+1448,XGBoost,Madinah,2027-02-28,811.6519120105504,Ramadan,24
+1448,XGBoost,Madinah,2027-03-07,615.2872447344661,Eid al-Fitr,2
+1448,XGBoost,Jeddah,2027-02-07,1928.3943796030283,Ramadan,3
+1448,XGBoost,Jeddah,2027-02-14,1835.3160366109907,Ramadan,10
+1448,XGBoost,Jeddah,2027-02-21,2188.0877129378914,Ramadan,17
+1448,XGBoost,Jeddah,2027-02-28,2593.5387110306024,Ramadan,24
+1448,XGBoost,Jeddah,2027-03-07,1914.776056855023,Eid al-Fitr,2
